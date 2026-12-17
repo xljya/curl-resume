@@ -62,6 +62,7 @@ export default {
     .tagline { color: #f85149; font-style: italic; margin-top: 1rem; }
     .hint { color: #8b949e; font-size: 0.9rem; margin-top: 1rem; }
   </style>
+  <script defer src="https://analytics.liucf.com/js/liucf-v1.js" referrerpolicy="no-referrer"></script>
 </head>
 <body>
   <div class="container">
